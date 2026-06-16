@@ -1,0 +1,5 @@
+Metric,Content-Based,Collaborative Filtering
+Precision@10,1.0,1.0
+Recall@10,0.333,0.333
+Accuracy,0.667,0.667
+Similarity Score,0.78,0.85

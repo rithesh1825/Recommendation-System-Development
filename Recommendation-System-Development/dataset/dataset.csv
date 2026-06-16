@@ -1,0 +1,1398 @@
+User_ID,Module_ID,Module_Name,Module_Category,Skill_Name,Module_Description,Time_Spent_Minutes,Completion_Status,Rating,Last_Access_Date
+U001,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,134,Completed,4,2025-09-28
+U001,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,67,In Progress,2,2026-05-11
+U001,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,80,In Progress,2,2025-11-21
+U001,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,165,Completed,2,2026-02-09
+U001,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,178,Completed,2,2026-05-05
+U001,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,169,Completed,5,2025-08-30
+U001,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,86,Completed,4,2026-03-03
+U001,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,181,In Progress,5,2026-01-31
+U001,M023,Data Engineering,Data Science,SQL,Database querying and data management.,153,Completed,5,2025-07-07
+U001,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,237,Completed,5,2026-01-05
+U001,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,22,Completed,2,2025-10-24
+U002,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,176,In Progress,4,2025-07-16
+U002,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,161,In Progress,2,2026-01-13
+U002,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,54,Completed,2,2026-01-31
+U002,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,47,Completed,2,2025-09-05
+U002,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,89,Completed,3,2026-01-22
+U002,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,107,Completed,3,2026-03-03
+U002,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,149,Completed,4,2025-10-08
+U002,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,133,Completed,5,2026-04-29
+U002,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,190,Completed,5,2026-05-24
+U002,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,105,In Progress,2,2026-04-10
+U002,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,61,Completed,4,2025-11-01
+U002,M022,Android Development,Mobile Development,Android,Mobile application development.,163,Completed,5,2026-06-11
+U002,M010,React Development,Web Development,React,Frontend application development.,39,Completed,2,2025-06-27
+U002,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,259,Completed,4,2026-05-28
+U002,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,269,Completed,5,2025-09-06
+U002,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,130,Completed,3,2026-04-11
+U002,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,98,Completed,2,2025-12-11
+U003,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,83,Completed,5,2026-01-30
+U003,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,47,Completed,3,2025-12-02
+U003,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,140,In Progress,2,2026-02-22
+U003,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,137,Completed,3,2025-12-18
+U003,M022,Android Development,Mobile Development,Android,Mobile application development.,78,Completed,4,2026-02-21
+U003,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,69,In Progress,2,2025-11-23
+U003,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,91,In Progress,4,2026-05-11
+U003,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,209,Completed,5,2025-07-22
+U003,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,293,Completed,5,2025-09-14
+U003,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,27,Completed,4,2026-04-17
+U003,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,65,In Progress,4,2025-08-22
+U003,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,129,Completed,5,2026-04-21
+U003,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,208,Completed,5,2026-01-06
+U003,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,175,Completed,5,2025-09-27
+U003,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,118,Completed,2,2025-08-24
+U003,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,185,In Progress,4,2026-05-24
+U003,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,20,Completed,5,2025-09-22
+U003,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,113,In Progress,3,2025-11-07
+U003,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,290,Completed,4,2025-12-28
+U003,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,51,Completed,4,2026-01-13
+U004,M010,React Development,Web Development,React,Frontend application development.,197,Completed,4,2026-01-20
+U004,M022,Android Development,Mobile Development,Android,Mobile application development.,230,Completed,4,2025-08-23
+U004,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,139,In Progress,4,2025-11-01
+U004,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,74,In Progress,5,2025-09-27
+U004,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,63,In Progress,5,2025-07-13
+U004,M023,Data Engineering,Data Science,SQL,Database querying and data management.,192,In Progress,4,2025-09-25
+U004,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,43,Completed,4,2026-02-15
+U004,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,77,In Progress,4,2026-03-06
+U004,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,26,Completed,3,2026-05-23
+U004,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,141,Completed,3,2025-08-07
+U004,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,136,Completed,2,2025-11-15
+U004,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,118,Completed,3,2025-10-05
+U004,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,82,Completed,5,2026-04-01
+U004,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,47,Completed,2,2025-11-10
+U004,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,65,In Progress,3,2025-06-24
+U004,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,32,Completed,5,2025-09-03
+U005,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,176,Completed,5,2025-09-30
+U005,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,260,Completed,5,2025-10-30
+U005,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,141,Completed,3,2025-10-28
+U005,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,83,In Progress,4,2025-07-24
+U005,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,153,Completed,4,2025-10-10
+U005,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,90,In Progress,3,2025-11-02
+U005,M022,Android Development,Mobile Development,Android,Mobile application development.,93,In Progress,2,2026-02-15
+U005,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,105,Completed,4,2026-01-03
+U005,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,55,Completed,2,2026-03-30
+U005,M020,Frontend Development,Web Development,JavaScript,Modern web development.,218,Completed,4,2025-06-25
+U005,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,300,Completed,4,2026-02-26
+U006,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,269,Completed,5,2025-06-24
+U006,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,267,Completed,4,2025-12-03
+U006,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,21,Completed,5,2025-12-17
+U006,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,119,Completed,4,2025-11-13
+U006,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,244,Completed,4,2026-02-23
+U006,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,231,In Progress,5,2025-10-10
+U006,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,219,Completed,4,2025-12-25
+U006,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,62,Completed,5,2025-10-19
+U006,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,179,Completed,3,2025-09-15
+U007,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,154,Completed,5,2025-10-22
+U007,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,32,Completed,3,2026-02-02
+U007,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,103,In Progress,5,2026-02-27
+U007,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,103,In Progress,5,2025-12-25
+U007,M022,Android Development,Mobile Development,Android,Mobile application development.,91,In Progress,5,2025-11-12
+U007,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,40,Completed,4,2025-10-18
+U007,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,158,Completed,2,2026-05-20
+U007,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,77,In Progress,4,2025-07-18
+U008,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,81,In Progress,3,2026-04-12
+U008,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,291,Completed,5,2026-04-18
+U008,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,239,Completed,4,2025-06-22
+U008,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,214,Completed,5,2026-03-22
+U008,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,161,Completed,4,2026-01-07
+U008,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,168,Completed,2,2026-06-02
+U008,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,167,Completed,4,2025-07-04
+U008,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,221,Completed,5,2026-03-06
+U008,M020,Frontend Development,Web Development,JavaScript,Modern web development.,171,Completed,2,2025-06-27
+U009,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,127,In Progress,2,2025-10-08
+U009,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,130,Completed,2,2025-12-12
+U009,M023,Data Engineering,Data Science,SQL,Database querying and data management.,59,Completed,5,2025-11-05
+U009,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,153,In Progress,3,2025-07-17
+U009,M010,React Development,Web Development,React,Frontend application development.,277,Completed,5,2025-09-13
+U009,M022,Android Development,Mobile Development,Android,Mobile application development.,239,Completed,5,2025-11-04
+U009,M020,Frontend Development,Web Development,JavaScript,Modern web development.,102,In Progress,4,2026-02-10
+U009,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,91,Completed,2,2025-10-28
+U009,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,138,Completed,3,2025-08-28
+U009,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,106,Completed,5,2026-06-01
+U009,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,203,Completed,5,2026-03-14
+U009,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,74,In Progress,5,2025-12-16
+U009,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,107,In Progress,4,2026-01-23
+U009,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,162,In Progress,4,2026-06-10
+U009,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,41,In Progress,3,2026-02-12
+U009,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,145,In Progress,5,2025-09-04
+U009,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,141,Completed,3,2025-07-20
+U009,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,134,In Progress,5,2026-06-07
+U010,M010,React Development,Web Development,React,Frontend application development.,161,Completed,5,2025-09-17
+U010,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,228,Completed,5,2025-09-07
+U010,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,110,In Progress,4,2025-06-21
+U010,M023,Data Engineering,Data Science,SQL,Database querying and data management.,89,Completed,5,2026-01-10
+U010,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,79,Completed,4,2026-04-15
+U010,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,200,Completed,4,2026-04-15
+U010,M022,Android Development,Mobile Development,Android,Mobile application development.,69,Completed,3,2026-02-25
+U010,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,190,Completed,5,2025-08-18
+U010,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,45,In Progress,4,2026-03-08
+U011,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,52,Completed,4,2025-07-24
+U011,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,46,Completed,5,2026-06-09
+U011,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,240,Completed,5,2025-10-13
+U011,M010,React Development,Web Development,React,Frontend application development.,107,Completed,5,2026-03-13
+U011,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,184,Completed,4,2025-10-14
+U011,M023,Data Engineering,Data Science,SQL,Database querying and data management.,36,Completed,2,2025-11-22
+U011,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,38,In Progress,5,2025-08-24
+U011,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,58,Completed,2,2026-03-31
+U011,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,41,Completed,4,2026-02-08
+U011,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,262,Completed,4,2025-11-14
+U011,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,253,Completed,4,2025-12-03
+U011,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,133,In Progress,5,2026-01-14
+U012,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,60,In Progress,2,2026-06-14
+U012,M010,React Development,Web Development,React,Frontend application development.,135,Completed,5,2025-06-28
+U012,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,94,Completed,5,2026-05-30
+U012,M020,Frontend Development,Web Development,JavaScript,Modern web development.,93,Completed,3,2025-06-19
+U012,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,136,Completed,4,2026-05-10
+U012,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,87,Completed,3,2025-07-30
+U012,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,228,Completed,4,2026-04-18
+U012,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,285,Completed,4,2026-03-31
+U012,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,156,Completed,5,2026-05-10
+U012,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,62,Completed,2,2026-01-09
+U012,M022,Android Development,Mobile Development,Android,Mobile application development.,132,In Progress,4,2026-04-13
+U012,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,97,Completed,5,2025-06-22
+U012,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,89,Completed,5,2025-10-02
+U012,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,132,Completed,5,2026-05-05
+U012,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,230,In Progress,4,2026-01-01
+U012,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,26,Completed,4,2026-04-30
+U012,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,292,Completed,4,2025-08-25
+U013,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,124,In Progress,4,2025-12-27
+U013,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,291,Completed,5,2026-04-23
+U013,M022,Android Development,Mobile Development,Android,Mobile application development.,104,In Progress,3,2025-11-17
+U013,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,193,Completed,5,2025-07-11
+U013,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,160,In Progress,5,2026-05-28
+U013,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,42,In Progress,5,2026-01-05
+U013,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,102,Completed,4,2026-04-17
+U013,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,251,Completed,5,2026-06-15
+U013,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,225,Completed,5,2026-05-19
+U013,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,152,Completed,3,2025-12-12
+U013,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,280,Completed,5,2025-11-01
+U013,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,72,Completed,2,2026-01-30
+U013,M023,Data Engineering,Data Science,SQL,Database querying and data management.,93,Completed,3,2025-11-03
+U013,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,51,In Progress,5,2026-06-01
+U013,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,60,Completed,3,2026-01-07
+U013,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,161,Completed,2,2025-11-19
+U013,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,77,Completed,2,2026-04-18
+U014,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,68,In Progress,5,2025-08-13
+U014,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,37,Completed,3,2026-01-25
+U014,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,107,In Progress,5,2025-09-29
+U014,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,20,Completed,4,2026-01-22
+U014,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,170,In Progress,4,2025-08-23
+U014,M023,Data Engineering,Data Science,SQL,Database querying and data management.,158,Completed,5,2025-10-30
+U014,M010,React Development,Web Development,React,Frontend application development.,108,Completed,5,2025-12-27
+U014,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,236,Completed,5,2026-01-02
+U014,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,81,In Progress,3,2025-08-27
+U014,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,79,In Progress,5,2025-11-17
+U014,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,101,Completed,2,2025-10-16
+U014,M020,Frontend Development,Web Development,JavaScript,Modern web development.,118,In Progress,5,2025-07-11
+U014,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,146,In Progress,3,2026-05-28
+U014,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,148,Completed,3,2025-08-17
+U014,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,45,Completed,4,2025-11-02
+U015,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,187,Completed,5,2025-12-24
+U015,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,40,Completed,5,2025-12-29
+U015,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,101,In Progress,5,2025-07-30
+U015,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,258,In Progress,5,2026-05-28
+U015,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,80,In Progress,2,2025-07-27
+U015,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,78,Completed,4,2026-04-30
+U015,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,45,Completed,5,2025-07-26
+U015,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,133,In Progress,2,2026-03-22
+U015,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,127,In Progress,5,2026-05-23
+U016,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,40,In Progress,3,2025-08-07
+U016,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,178,In Progress,5,2025-07-01
+U016,M010,React Development,Web Development,React,Frontend application development.,147,In Progress,3,2025-08-21
+U016,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,79,Completed,3,2025-10-22
+U016,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,237,Completed,5,2026-02-05
+U016,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,139,In Progress,2,2026-01-19
+U016,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,38,In Progress,3,2025-11-01
+U016,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,170,Completed,4,2026-01-13
+U016,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,296,Completed,5,2026-02-07
+U016,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,97,In Progress,5,2026-03-06
+U016,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,143,Completed,5,2026-04-22
+U016,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,217,Completed,4,2025-08-27
+U016,M020,Frontend Development,Web Development,JavaScript,Modern web development.,267,Completed,5,2026-01-15
+U017,M010,React Development,Web Development,React,Frontend application development.,293,Completed,5,2025-07-13
+U017,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,280,Completed,4,2026-04-27
+U017,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,99,Completed,2,2025-11-02
+U017,M022,Android Development,Mobile Development,Android,Mobile application development.,168,In Progress,2,2025-12-11
+U017,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,43,Completed,3,2026-01-15
+U017,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,226,Completed,5,2026-03-18
+U017,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,53,In Progress,3,2025-09-12
+U017,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,255,Completed,5,2025-10-02
+U017,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,62,In Progress,4,2026-02-04
+U017,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,195,Completed,5,2025-12-24
+U017,M020,Frontend Development,Web Development,JavaScript,Modern web development.,139,Completed,2,2026-05-08
+U017,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,77,Completed,3,2025-07-04
+U017,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,162,Completed,5,2025-12-10
+U017,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,121,Completed,2,2026-06-08
+U017,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,157,Completed,4,2026-04-13
+U017,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,114,In Progress,5,2025-07-06
+U017,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,169,Completed,4,2025-12-02
+U017,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,47,In Progress,4,2025-07-05
+U017,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,240,Completed,4,2026-06-03
+U018,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,144,Completed,4,2026-02-15
+U018,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,119,Completed,3,2025-10-26
+U018,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,158,Completed,4,2025-11-13
+U018,M020,Frontend Development,Web Development,JavaScript,Modern web development.,126,Completed,3,2025-07-15
+U018,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,245,Completed,4,2025-08-04
+U018,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,91,In Progress,5,2026-05-30
+U018,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,175,Completed,5,2025-10-31
+U018,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,80,Completed,5,2025-12-12
+U018,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,114,In Progress,2,2025-09-10
+U018,M010,React Development,Web Development,React,Frontend application development.,35,Completed,4,2025-11-24
+U018,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,68,In Progress,4,2026-04-14
+U018,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,43,In Progress,5,2025-07-11
+U018,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,172,In Progress,3,2026-06-05
+U018,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,105,Completed,2,2026-02-11
+U018,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,164,Completed,3,2026-03-02
+U018,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,161,In Progress,2,2026-03-01
+U018,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,79,Completed,3,2025-12-29
+U019,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,64,In Progress,2,2026-01-31
+U019,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,52,In Progress,2,2025-11-12
+U019,M020,Frontend Development,Web Development,JavaScript,Modern web development.,136,In Progress,4,2025-10-15
+U019,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,112,Completed,5,2025-09-26
+U019,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,135,Completed,2,2025-10-01
+U019,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,177,In Progress,3,2026-05-24
+U019,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,137,Completed,4,2025-07-21
+U019,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,35,Completed,2,2025-10-13
+U019,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,129,Completed,5,2025-06-29
+U019,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,245,In Progress,4,2025-06-16
+U019,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,38,In Progress,5,2026-05-05
+U019,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,275,Completed,5,2026-04-01
+U019,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,52,Completed,2,2026-01-26
+U019,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,117,In Progress,4,2025-08-14
+U019,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,136,In Progress,4,2025-09-30
+U019,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,45,Completed,5,2025-06-21
+U019,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,161,Completed,2,2026-02-25
+U019,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,135,In Progress,5,2026-02-19
+U019,M010,React Development,Web Development,React,Frontend application development.,206,Completed,5,2025-10-26
+U019,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,126,In Progress,5,2026-04-28
+U020,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,115,In Progress,2,2026-04-10
+U020,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,270,Completed,4,2025-09-01
+U020,M022,Android Development,Mobile Development,Android,Mobile application development.,51,Completed,4,2025-11-17
+U020,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,128,In Progress,4,2026-05-20
+U020,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,173,In Progress,4,2026-01-07
+U020,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,146,In Progress,5,2025-08-24
+U020,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,59,In Progress,3,2025-07-14
+U020,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,77,Completed,5,2026-04-21
+U020,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,162,Completed,4,2025-12-09
+U020,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,191,Completed,4,2025-08-26
+U020,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,129,In Progress,3,2025-09-01
+U020,M020,Frontend Development,Web Development,JavaScript,Modern web development.,275,Completed,4,2025-07-14
+U020,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,127,Completed,5,2026-03-15
+U021,M023,Data Engineering,Data Science,SQL,Database querying and data management.,143,In Progress,4,2025-09-17
+U021,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,116,Completed,3,2025-11-13
+U021,M010,React Development,Web Development,React,Frontend application development.,107,Completed,5,2026-03-27
+U021,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,99,Completed,4,2025-12-31
+U021,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,133,Completed,4,2026-03-28
+U021,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,278,Completed,4,2026-05-21
+U021,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,89,Completed,2,2025-11-01
+U021,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,144,Completed,5,2025-08-09
+U021,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,126,Completed,5,2026-01-27
+U021,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,251,Completed,4,2026-04-18
+U021,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,230,Completed,5,2026-04-20
+U021,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,171,Completed,4,2025-10-09
+U022,M022,Android Development,Mobile Development,Android,Mobile application development.,247,Completed,4,2025-11-07
+U022,M010,React Development,Web Development,React,Frontend application development.,53,Completed,3,2025-12-03
+U022,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,148,Completed,3,2025-09-02
+U022,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,38,Completed,4,2025-11-24
+U022,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,131,In Progress,2,2026-06-06
+U022,M020,Frontend Development,Web Development,JavaScript,Modern web development.,39,Completed,5,2026-01-06
+U022,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,166,In Progress,5,2025-11-20
+U022,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,94,Completed,5,2026-04-18
+U022,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,25,Completed,5,2025-12-31
+U022,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,178,Completed,3,2025-10-23
+U022,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,142,Completed,5,2025-11-04
+U022,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,182,Completed,4,2025-11-04
+U022,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,154,In Progress,5,2026-05-06
+U022,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,99,In Progress,5,2025-12-24
+U022,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,105,Completed,3,2026-03-21
+U022,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,150,Completed,2,2025-07-26
+U023,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,46,In Progress,3,2026-04-02
+U023,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,170,Completed,5,2026-03-19
+U023,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,39,Completed,3,2026-03-17
+U023,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,138,Completed,5,2025-08-31
+U023,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,294,Completed,5,2025-08-30
+U023,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,180,In Progress,4,2026-01-05
+U023,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,132,In Progress,3,2026-05-12
+U023,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,133,In Progress,5,2025-07-27
+U023,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,190,Completed,5,2025-08-17
+U024,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,93,Completed,4,2026-05-07
+U024,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,177,Completed,2,2025-08-15
+U024,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,138,Completed,5,2025-08-22
+U024,M010,React Development,Web Development,React,Frontend application development.,135,Completed,2,2025-08-27
+U024,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,102,In Progress,3,2025-08-10
+U024,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,148,In Progress,5,2026-03-30
+U024,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,135,Completed,2,2026-04-24
+U024,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,41,In Progress,4,2025-09-30
+U025,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,105,In Progress,2,2026-05-13
+U025,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,44,Completed,4,2025-09-03
+U025,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,92,In Progress,5,2026-02-06
+U025,M023,Data Engineering,Data Science,SQL,Database querying and data management.,105,Completed,3,2026-05-05
+U025,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,109,Completed,3,2026-01-08
+U025,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,53,Completed,5,2025-08-15
+U025,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,199,Completed,4,2025-09-02
+U025,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,284,Completed,5,2025-12-29
+U025,M020,Frontend Development,Web Development,JavaScript,Modern web development.,154,Completed,3,2026-04-29
+U025,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,150,Completed,5,2025-12-12
+U025,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,112,Completed,2,2026-01-08
+U025,M022,Android Development,Mobile Development,Android,Mobile application development.,174,In Progress,4,2025-12-23
+U025,M010,React Development,Web Development,React,Frontend application development.,69,In Progress,5,2026-02-20
+U025,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,59,Completed,3,2026-05-07
+U025,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,45,Completed,4,2025-09-29
+U025,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,106,Completed,2,2025-08-03
+U025,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,172,Completed,3,2025-12-05
+U025,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,61,Completed,3,2026-03-15
+U026,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,114,Completed,3,2025-07-03
+U026,M020,Frontend Development,Web Development,JavaScript,Modern web development.,138,Completed,5,2026-01-22
+U026,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,148,In Progress,5,2025-09-18
+U026,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,61,In Progress,5,2026-03-05
+U026,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,184,Completed,4,2026-05-20
+U026,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,215,Completed,5,2025-09-05
+U026,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,152,In Progress,2,2026-04-13
+U026,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,41,Completed,4,2026-03-25
+U026,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,235,In Progress,5,2025-09-26
+U026,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,131,In Progress,3,2026-04-30
+U026,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,235,Completed,4,2025-12-19
+U026,M010,React Development,Web Development,React,Frontend application development.,126,Completed,2,2026-05-19
+U026,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,148,In Progress,5,2025-12-06
+U026,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,118,Completed,3,2026-05-05
+U026,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,177,Completed,5,2026-06-01
+U026,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,145,In Progress,5,2025-07-18
+U026,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,157,Completed,5,2026-04-06
+U026,M023,Data Engineering,Data Science,SQL,Database querying and data management.,93,Completed,2,2025-10-17
+U026,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,140,In Progress,3,2025-10-29
+U027,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,127,Completed,3,2025-07-23
+U027,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,136,Completed,5,2026-04-20
+U027,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,272,In Progress,5,2025-09-14
+U027,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,151,Completed,2,2025-08-25
+U027,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,56,In Progress,3,2026-01-17
+U027,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,20,In Progress,5,2025-08-05
+U027,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,81,Completed,4,2025-08-27
+U027,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,67,Completed,5,2025-07-10
+U027,M020,Frontend Development,Web Development,JavaScript,Modern web development.,154,Completed,2,2025-12-13
+U027,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,154,Completed,2,2025-09-10
+U027,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,119,Completed,2,2025-10-18
+U027,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,119,In Progress,2,2025-12-06
+U027,M010,React Development,Web Development,React,Frontend application development.,24,Completed,4,2025-12-15
+U027,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,108,Completed,2,2026-02-12
+U027,M023,Data Engineering,Data Science,SQL,Database querying and data management.,268,Completed,4,2025-12-27
+U027,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,31,Completed,3,2025-12-17
+U027,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,284,Completed,5,2026-03-18
+U028,M022,Android Development,Mobile Development,Android,Mobile application development.,184,Completed,5,2026-05-28
+U028,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,93,Completed,3,2025-12-15
+U028,M023,Data Engineering,Data Science,SQL,Database querying and data management.,104,In Progress,2,2026-01-27
+U028,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,114,In Progress,2,2025-11-04
+U028,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,132,In Progress,5,2025-11-30
+U028,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,67,In Progress,4,2025-10-04
+U028,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,114,In Progress,5,2025-09-23
+U028,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,41,Completed,4,2025-11-10
+U028,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,130,Completed,2,2025-08-11
+U028,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,159,In Progress,3,2026-01-16
+U028,M010,React Development,Web Development,React,Frontend application development.,46,In Progress,4,2026-05-06
+U028,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,95,In Progress,4,2026-01-10
+U028,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,174,Completed,5,2025-11-09
+U028,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,133,Completed,3,2025-12-18
+U028,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,30,In Progress,5,2025-12-17
+U028,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,190,Completed,5,2025-07-23
+U028,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,39,In Progress,2,2025-07-07
+U028,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,113,In Progress,5,2025-09-26
+U028,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,27,Completed,3,2026-04-03
+U028,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,28,In Progress,5,2026-04-12
+U029,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,135,In Progress,3,2025-12-08
+U029,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,233,Completed,5,2026-05-07
+U029,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,155,In Progress,3,2025-12-10
+U029,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,100,Completed,5,2025-07-18
+U029,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,83,In Progress,4,2026-04-18
+U029,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,67,Completed,2,2025-10-03
+U029,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,163,In Progress,5,2026-04-16
+U029,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,86,Completed,4,2025-06-20
+U029,M020,Frontend Development,Web Development,JavaScript,Modern web development.,74,Completed,5,2025-08-06
+U030,M023,Data Engineering,Data Science,SQL,Database querying and data management.,160,In Progress,2,2025-09-11
+U030,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,196,Completed,5,2026-03-27
+U030,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,112,Completed,3,2025-09-28
+U030,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,51,In Progress,3,2026-03-05
+U030,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,80,In Progress,3,2025-10-06
+U030,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,112,Completed,2,2025-09-05
+U030,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,139,In Progress,4,2025-09-06
+U030,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,276,Completed,4,2026-05-02
+U030,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,99,Completed,2,2025-11-24
+U030,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,154,Completed,5,2025-11-17
+U030,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,167,In Progress,5,2026-05-09
+U030,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,101,In Progress,3,2025-07-22
+U031,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,153,Completed,4,2025-11-06
+U031,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,151,Completed,4,2025-09-23
+U031,M022,Android Development,Mobile Development,Android,Mobile application development.,197,Completed,4,2026-03-23
+U031,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,102,Completed,3,2025-06-17
+U031,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,108,Completed,3,2025-09-23
+U031,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,140,Completed,5,2026-02-07
+U031,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,161,Completed,3,2026-01-26
+U031,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,180,In Progress,3,2026-01-11
+U031,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,148,Completed,2,2025-07-22
+U032,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,27,Completed,2,2026-05-05
+U032,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,167,Completed,2,2026-01-31
+U032,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,166,In Progress,3,2025-11-14
+U032,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,147,In Progress,2,2025-07-29
+U032,M022,Android Development,Mobile Development,Android,Mobile application development.,284,Completed,5,2026-01-12
+U032,M020,Frontend Development,Web Development,JavaScript,Modern web development.,82,Completed,5,2025-06-30
+U032,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,196,Completed,5,2025-10-26
+U032,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,35,Completed,2,2026-03-27
+U032,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,126,In Progress,5,2025-10-11
+U032,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,72,In Progress,5,2025-12-23
+U033,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,235,Completed,5,2026-02-09
+U033,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,44,Completed,3,2026-05-21
+U033,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,118,In Progress,4,2025-08-04
+U033,M023,Data Engineering,Data Science,SQL,Database querying and data management.,83,Completed,5,2026-03-26
+U033,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,167,Completed,4,2026-01-06
+U033,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,160,Completed,4,2025-10-03
+U033,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,147,In Progress,5,2026-01-09
+U033,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,25,In Progress,5,2026-04-30
+U033,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,249,Completed,5,2025-10-24
+U033,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,75,Completed,3,2025-08-21
+U033,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,132,Completed,5,2026-05-21
+U033,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,146,In Progress,4,2025-08-14
+U033,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,93,Completed,5,2025-09-14
+U033,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,147,Completed,4,2025-11-07
+U033,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,87,In Progress,3,2025-12-10
+U033,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,113,Completed,5,2026-05-23
+U033,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,133,Completed,5,2025-08-28
+U034,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,162,Completed,4,2025-12-10
+U034,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,70,Completed,3,2025-08-11
+U034,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,148,Completed,5,2026-05-26
+U034,M010,React Development,Web Development,React,Frontend application development.,29,Completed,2,2026-04-06
+U034,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,241,Completed,5,2025-09-23
+U034,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,58,In Progress,5,2025-08-09
+U034,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,103,In Progress,3,2025-08-06
+U034,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,61,Completed,4,2025-11-26
+U034,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,271,In Progress,5,2025-12-25
+U034,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,164,Completed,5,2026-01-13
+U034,M020,Frontend Development,Web Development,JavaScript,Modern web development.,24,Completed,5,2025-12-09
+U034,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,48,In Progress,4,2025-11-14
+U034,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,26,Completed,4,2025-08-14
+U034,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,87,In Progress,5,2025-07-15
+U034,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,33,Completed,3,2025-08-21
+U034,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,163,In Progress,5,2025-09-20
+U035,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,225,Completed,4,2025-10-02
+U035,M020,Frontend Development,Web Development,JavaScript,Modern web development.,135,In Progress,5,2025-06-19
+U035,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,152,Completed,3,2026-03-01
+U035,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,142,In Progress,4,2025-09-19
+U035,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,100,Completed,5,2026-03-19
+U035,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,256,Completed,5,2025-12-22
+U035,M022,Android Development,Mobile Development,Android,Mobile application development.,87,In Progress,4,2025-08-07
+U035,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,69,Completed,5,2026-02-09
+U035,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,162,In Progress,4,2026-01-14
+U035,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,96,In Progress,3,2026-01-19
+U035,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,145,Completed,3,2026-01-04
+U035,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,209,Completed,5,2025-09-02
+U035,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,93,Completed,4,2026-04-14
+U035,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,221,In Progress,5,2025-12-21
+U035,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,194,Completed,4,2026-05-25
+U035,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,40,Completed,4,2025-12-20
+U035,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,85,In Progress,5,2025-10-13
+U035,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,171,In Progress,4,2025-09-13
+U036,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,283,Completed,4,2026-02-16
+U036,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,145,Completed,4,2025-11-16
+U036,M023,Data Engineering,Data Science,SQL,Database querying and data management.,140,Completed,4,2026-04-25
+U036,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,121,Completed,4,2025-09-07
+U036,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,224,Completed,4,2025-07-16
+U036,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,142,Completed,5,2025-07-17
+U036,M020,Frontend Development,Web Development,JavaScript,Modern web development.,93,Completed,3,2026-01-02
+U036,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,285,Completed,5,2026-05-16
+U036,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,166,In Progress,2,2026-02-17
+U036,M022,Android Development,Mobile Development,Android,Mobile application development.,164,In Progress,4,2025-11-14
+U036,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,29,In Progress,3,2025-11-24
+U036,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,67,Completed,5,2026-01-18
+U037,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,54,Completed,5,2025-09-30
+U037,M010,React Development,Web Development,React,Frontend application development.,89,In Progress,5,2026-03-09
+U037,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,204,Completed,4,2026-03-24
+U037,M020,Frontend Development,Web Development,JavaScript,Modern web development.,85,Completed,5,2026-03-12
+U037,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,106,In Progress,2,2026-01-15
+U037,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,64,In Progress,3,2025-08-07
+U037,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,129,In Progress,5,2025-09-25
+U037,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,42,In Progress,4,2025-11-22
+U038,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,135,Completed,4,2025-07-09
+U038,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,239,Completed,4,2026-01-09
+U038,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,123,In Progress,3,2025-06-29
+U038,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,296,In Progress,5,2026-04-16
+U038,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,114,Completed,4,2025-08-05
+U038,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,76,Completed,3,2026-04-08
+U038,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,59,Completed,5,2025-10-26
+U038,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,126,In Progress,4,2025-06-21
+U038,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,257,In Progress,5,2025-07-10
+U038,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,183,Completed,4,2025-07-02
+U038,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,154,Completed,2,2025-10-30
+U038,M023,Data Engineering,Data Science,SQL,Database querying and data management.,39,Completed,4,2025-08-31
+U038,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,35,In Progress,2,2025-09-08
+U038,M010,React Development,Web Development,React,Frontend application development.,166,In Progress,3,2025-09-14
+U038,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,62,In Progress,3,2025-12-30
+U038,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,49,Completed,5,2025-07-02
+U038,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,169,Completed,3,2025-10-08
+U038,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,150,Completed,2,2025-10-30
+U039,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,108,Completed,5,2025-06-22
+U039,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,258,In Progress,4,2026-05-16
+U039,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,240,Completed,4,2026-05-30
+U039,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,124,In Progress,4,2026-03-15
+U039,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,127,In Progress,3,2025-12-06
+U039,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,134,Completed,5,2025-12-04
+U039,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,40,In Progress,5,2025-07-01
+U039,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,287,In Progress,4,2025-12-19
+U039,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,65,In Progress,2,2025-09-13
+U039,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,155,Completed,5,2026-04-11
+U039,M010,React Development,Web Development,React,Frontend application development.,120,Completed,4,2026-06-04
+U039,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,138,Completed,4,2025-07-06
+U039,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,156,In Progress,5,2025-12-03
+U039,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,83,In Progress,3,2025-10-23
+U039,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,59,Completed,4,2026-01-25
+U039,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,48,In Progress,3,2026-05-30
+U039,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,177,In Progress,5,2026-06-07
+U039,M020,Frontend Development,Web Development,JavaScript,Modern web development.,72,Completed,3,2026-05-12
+U039,M023,Data Engineering,Data Science,SQL,Database querying and data management.,172,Completed,2,2026-05-29
+U039,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,173,In Progress,5,2025-07-06
+U040,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,180,Completed,5,2026-01-12
+U040,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,153,In Progress,3,2026-02-22
+U040,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,196,Completed,5,2026-01-26
+U040,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,162,In Progress,2,2025-08-17
+U040,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,180,Completed,3,2025-07-03
+U040,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,162,Completed,5,2025-10-05
+U040,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,108,In Progress,2,2025-07-21
+U040,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,154,Completed,5,2026-01-03
+U040,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,124,Completed,5,2026-03-31
+U040,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,116,Completed,4,2026-03-13
+U040,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,81,In Progress,5,2026-02-20
+U040,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,56,In Progress,4,2025-10-21
+U040,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,163,In Progress,2,2025-11-16
+U040,M010,React Development,Web Development,React,Frontend application development.,162,Completed,5,2025-09-17
+U040,M023,Data Engineering,Data Science,SQL,Database querying and data management.,119,Completed,3,2026-02-11
+U040,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,72,Completed,4,2025-12-28
+U040,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,135,Completed,2,2025-12-08
+U040,M022,Android Development,Mobile Development,Android,Mobile application development.,157,Completed,2,2026-03-10
+U040,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,188,Completed,4,2025-12-04
+U041,M020,Frontend Development,Web Development,JavaScript,Modern web development.,242,Completed,4,2026-02-11
+U041,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,121,In Progress,3,2026-02-13
+U041,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,92,Completed,4,2025-12-03
+U041,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,156,Completed,5,2025-07-18
+U041,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,198,Completed,5,2026-02-02
+U041,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,151,Completed,4,2025-10-04
+U041,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,45,In Progress,5,2025-10-18
+U041,M022,Android Development,Mobile Development,Android,Mobile application development.,72,In Progress,4,2025-12-08
+U041,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,125,In Progress,4,2026-05-23
+U041,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,57,Completed,3,2026-06-07
+U041,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,161,In Progress,4,2025-08-20
+U041,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,95,Completed,5,2026-03-29
+U041,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,204,Completed,4,2026-02-18
+U041,M010,React Development,Web Development,React,Frontend application development.,165,Completed,5,2026-02-10
+U041,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,160,In Progress,5,2025-07-15
+U041,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,85,Completed,4,2025-10-08
+U041,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,137,Completed,5,2026-03-21
+U041,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,63,In Progress,4,2026-04-05
+U042,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,115,Completed,5,2026-05-16
+U042,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,144,Completed,5,2026-06-07
+U042,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,156,Completed,2,2025-09-06
+U042,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,123,Completed,5,2026-06-07
+U042,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,157,Completed,4,2026-01-20
+U042,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,148,Completed,2,2025-06-23
+U042,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,65,In Progress,5,2026-04-22
+U042,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,254,Completed,4,2026-03-31
+U042,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,69,Completed,3,2025-08-02
+U042,M023,Data Engineering,Data Science,SQL,Database querying and data management.,110,In Progress,4,2026-01-30
+U042,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,40,Completed,5,2025-12-06
+U042,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,137,In Progress,5,2025-08-30
+U042,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,298,Completed,4,2026-02-20
+U042,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,40,Completed,4,2025-07-16
+U042,M022,Android Development,Mobile Development,Android,Mobile application development.,43,Completed,2,2025-11-20
+U042,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,116,Completed,5,2025-09-06
+U042,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,34,Completed,5,2025-07-24
+U042,M020,Frontend Development,Web Development,JavaScript,Modern web development.,63,Completed,2,2026-05-04
+U042,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,231,Completed,5,2025-07-20
+U043,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,121,Completed,3,2026-05-07
+U043,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,161,Completed,5,2025-08-31
+U043,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,165,Completed,3,2025-11-28
+U043,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,118,Completed,4,2026-04-05
+U043,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,148,Completed,2,2025-12-20
+U043,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,145,Completed,4,2025-11-04
+U043,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,39,Completed,3,2025-12-23
+U043,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,103,In Progress,5,2026-05-31
+U043,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,235,Completed,5,2025-10-07
+U043,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,111,Completed,3,2025-09-05
+U043,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,230,In Progress,5,2026-03-12
+U043,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,41,In Progress,5,2025-08-03
+U043,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,183,Completed,5,2026-05-09
+U043,M020,Frontend Development,Web Development,JavaScript,Modern web development.,88,Completed,2,2026-03-29
+U043,M022,Android Development,Mobile Development,Android,Mobile application development.,59,In Progress,5,2025-11-28
+U043,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,212,Completed,5,2026-04-22
+U043,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,121,Completed,4,2026-01-09
+U043,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,112,Completed,5,2026-01-28
+U043,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,153,Completed,4,2026-05-02
+U043,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,130,Completed,3,2025-10-29
+U044,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,41,In Progress,5,2025-09-02
+U044,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,166,Completed,3,2025-09-22
+U044,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,117,Completed,3,2026-03-21
+U044,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,188,Completed,4,2026-01-12
+U044,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,146,Completed,4,2026-04-02
+U044,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,162,Completed,4,2025-11-05
+U044,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,127,In Progress,4,2026-01-13
+U044,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,39,In Progress,5,2025-12-13
+U044,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,183,Completed,5,2025-07-30
+U044,M020,Frontend Development,Web Development,JavaScript,Modern web development.,172,Completed,5,2025-08-04
+U044,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,137,Completed,3,2026-04-22
+U044,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,97,Completed,3,2026-06-12
+U044,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,105,Completed,5,2025-08-02
+U044,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,104,Completed,5,2025-11-02
+U044,M010,React Development,Web Development,React,Frontend application development.,130,Completed,4,2025-07-17
+U044,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,96,Completed,3,2026-01-02
+U045,M023,Data Engineering,Data Science,SQL,Database querying and data management.,113,Completed,5,2026-04-18
+U045,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,171,Completed,3,2025-09-09
+U045,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,160,Completed,3,2026-06-02
+U045,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,173,Completed,5,2025-11-03
+U045,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,37,Completed,4,2025-11-18
+U045,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,55,In Progress,5,2025-07-26
+U045,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,81,Completed,4,2026-02-06
+U045,M010,React Development,Web Development,React,Frontend application development.,128,In Progress,3,2025-12-04
+U045,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,134,In Progress,2,2025-08-13
+U045,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,269,Completed,5,2025-11-22
+U045,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,159,Completed,5,2026-05-28
+U045,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,299,Completed,5,2025-09-14
+U045,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,47,Completed,2,2026-02-08
+U045,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,62,In Progress,4,2025-07-19
+U045,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,164,Completed,2,2025-07-20
+U045,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,104,Completed,5,2025-11-07
+U045,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,22,Completed,2,2026-04-26
+U046,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,293,Completed,5,2025-08-18
+U046,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,108,In Progress,3,2026-06-03
+U046,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,46,Completed,5,2026-01-15
+U046,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,141,Completed,5,2026-04-17
+U046,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,109,In Progress,3,2026-01-07
+U046,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,136,In Progress,4,2026-03-02
+U046,M023,Data Engineering,Data Science,SQL,Database querying and data management.,209,Completed,5,2025-10-15
+U046,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,132,Completed,2,2025-06-24
+U046,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,101,Completed,5,2026-05-12
+U046,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,31,Completed,4,2025-06-17
+U046,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,25,Completed,2,2025-12-22
+U046,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,62,Completed,2,2026-02-11
+U047,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,135,Completed,3,2025-08-16
+U047,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,219,Completed,5,2026-06-13
+U047,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,72,In Progress,3,2026-01-24
+U047,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,267,Completed,4,2026-04-24
+U047,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,113,Completed,3,2025-12-31
+U047,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,137,Completed,3,2026-04-18
+U047,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,145,In Progress,4,2025-09-18
+U047,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,172,Completed,4,2025-11-29
+U047,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,170,Completed,5,2026-04-18
+U047,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,110,In Progress,4,2025-10-24
+U047,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,96,In Progress,3,2025-08-05
+U047,M020,Frontend Development,Web Development,JavaScript,Modern web development.,292,Completed,4,2026-04-08
+U047,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,50,Completed,4,2026-02-13
+U047,M022,Android Development,Mobile Development,Android,Mobile application development.,49,Completed,4,2026-03-14
+U047,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,56,In Progress,4,2025-09-27
+U047,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,127,In Progress,5,2025-08-14
+U048,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,145,Completed,3,2026-01-19
+U048,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,67,Completed,3,2026-01-05
+U048,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,278,Completed,5,2026-05-19
+U048,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,122,Completed,5,2025-10-10
+U048,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,169,Completed,4,2025-12-01
+U048,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,224,Completed,5,2025-06-30
+U048,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,126,Completed,5,2025-06-17
+U048,M023,Data Engineering,Data Science,SQL,Database querying and data management.,145,Completed,5,2026-03-22
+U048,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,164,Completed,2,2026-05-31
+U048,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,194,Completed,4,2026-05-30
+U049,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,88,In Progress,2,2025-09-10
+U049,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,158,Completed,4,2026-05-25
+U049,M010,React Development,Web Development,React,Frontend application development.,259,Completed,5,2026-02-24
+U049,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,46,Completed,5,2025-07-16
+U049,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,96,Completed,3,2026-05-30
+U049,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,87,Completed,5,2025-12-19
+U049,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,132,Completed,2,2026-04-16
+U049,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,73,Completed,3,2025-08-18
+U049,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,276,Completed,5,2025-07-27
+U049,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,62,Completed,5,2025-08-04
+U049,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,72,In Progress,3,2026-03-02
+U049,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,165,Completed,2,2025-12-18
+U050,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,53,In Progress,3,2026-02-08
+U050,M020,Frontend Development,Web Development,JavaScript,Modern web development.,102,Completed,3,2026-02-09
+U050,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,145,In Progress,5,2026-04-04
+U050,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,280,Completed,5,2025-11-15
+U050,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,135,Completed,5,2026-05-08
+U050,M023,Data Engineering,Data Science,SQL,Database querying and data management.,123,Completed,2,2025-09-25
+U050,M010,React Development,Web Development,React,Frontend application development.,114,Completed,4,2025-10-26
+U050,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,203,Completed,5,2025-08-22
+U050,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,43,In Progress,2,2025-10-24
+U050,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,36,In Progress,4,2025-09-15
+U050,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,175,In Progress,5,2025-11-08
+U050,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,146,Completed,3,2026-01-29
+U050,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,92,In Progress,4,2025-12-25
+U050,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,164,In Progress,3,2025-10-10
+U050,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,32,Completed,4,2026-05-23
+U050,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,180,Completed,2,2025-10-23
+U051,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,97,In Progress,3,2026-03-26
+U051,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,143,Completed,5,2025-07-15
+U051,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,184,Completed,5,2026-05-04
+U051,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,62,Completed,4,2026-05-20
+U051,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,280,Completed,5,2026-01-10
+U051,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,129,Completed,3,2025-07-15
+U051,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,44,Completed,2,2026-06-15
+U051,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,142,Completed,3,2026-05-07
+U052,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,297,Completed,5,2026-04-09
+U052,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,38,In Progress,5,2026-02-18
+U052,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,42,Completed,5,2026-04-24
+U052,M022,Android Development,Mobile Development,Android,Mobile application development.,100,Completed,2,2025-12-09
+U052,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,55,In Progress,4,2025-12-02
+U052,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,284,Completed,4,2025-07-04
+U052,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,137,Completed,4,2025-09-17
+U052,M023,Data Engineering,Data Science,SQL,Database querying and data management.,176,Completed,2,2025-07-18
+U052,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,132,Completed,3,2025-12-18
+U052,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,280,Completed,4,2026-03-30
+U053,M020,Frontend Development,Web Development,JavaScript,Modern web development.,90,Completed,3,2025-07-20
+U053,M022,Android Development,Mobile Development,Android,Mobile application development.,83,In Progress,2,2025-09-05
+U053,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,26,Completed,4,2025-07-13
+U053,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,72,Completed,4,2025-09-23
+U053,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,120,In Progress,3,2026-01-15
+U053,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,81,Completed,2,2025-10-05
+U053,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,48,Completed,5,2026-02-12
+U053,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,172,In Progress,5,2026-05-10
+U053,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,112,In Progress,2,2026-01-04
+U053,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,219,Completed,4,2025-08-28
+U053,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,213,In Progress,5,2025-09-09
+U053,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,140,In Progress,3,2026-05-09
+U053,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,170,Completed,2,2026-05-12
+U053,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,87,Completed,2,2026-02-25
+U054,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,128,In Progress,5,2025-06-21
+U054,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,41,In Progress,5,2025-07-23
+U054,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,91,Completed,3,2026-05-04
+U054,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,40,In Progress,4,2025-09-27
+U054,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,59,In Progress,3,2025-09-14
+U054,M010,React Development,Web Development,React,Frontend application development.,220,Completed,5,2025-08-19
+U054,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,99,Completed,2,2025-06-23
+U054,M023,Data Engineering,Data Science,SQL,Database querying and data management.,181,Completed,5,2026-05-17
+U055,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,55,In Progress,2,2025-06-21
+U055,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,61,Completed,2,2025-10-04
+U055,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,153,Completed,4,2025-09-24
+U055,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,62,In Progress,4,2025-12-07
+U055,M020,Frontend Development,Web Development,JavaScript,Modern web development.,88,In Progress,3,2026-04-16
+U055,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,105,Completed,2,2025-11-08
+U055,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,154,In Progress,4,2026-05-14
+U055,M010,React Development,Web Development,React,Frontend application development.,267,Completed,5,2025-07-29
+U055,M022,Android Development,Mobile Development,Android,Mobile application development.,247,Completed,4,2025-10-25
+U055,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,134,Completed,5,2025-10-03
+U055,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,114,Completed,3,2026-03-27
+U056,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,240,Completed,4,2025-12-11
+U056,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,158,Completed,5,2026-03-16
+U056,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,161,Completed,2,2025-07-15
+U056,M022,Android Development,Mobile Development,Android,Mobile application development.,77,In Progress,5,2026-01-02
+U056,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,126,In Progress,3,2026-01-03
+U056,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,39,In Progress,4,2025-08-27
+U056,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,50,In Progress,4,2025-10-01
+U056,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,65,Completed,2,2026-02-21
+U056,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,122,Completed,2,2026-05-11
+U056,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,92,Completed,5,2026-01-07
+U056,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,42,Completed,4,2025-09-05
+U056,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,22,In Progress,5,2025-12-09
+U057,M010,React Development,Web Development,React,Frontend application development.,259,Completed,4,2026-02-10
+U057,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,21,Completed,3,2025-11-18
+U057,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,79,Completed,2,2025-09-11
+U057,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,22,In Progress,4,2025-12-26
+U057,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,288,Completed,4,2025-12-05
+U057,M020,Frontend Development,Web Development,JavaScript,Modern web development.,46,Completed,4,2026-03-02
+U057,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,127,Completed,3,2025-10-07
+U057,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,56,In Progress,2,2025-06-16
+U057,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,43,Completed,4,2026-05-24
+U057,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,153,In Progress,3,2025-11-16
+U057,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,137,In Progress,4,2026-05-03
+U058,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,103,Completed,5,2026-01-04
+U058,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,89,In Progress,5,2026-02-16
+U058,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,71,In Progress,2,2026-04-07
+U058,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,159,Completed,4,2026-04-22
+U058,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,135,Completed,3,2025-10-20
+U058,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,124,Completed,4,2026-04-15
+U058,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,73,In Progress,4,2025-10-27
+U058,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,138,Completed,4,2026-01-31
+U058,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,143,Completed,4,2026-03-27
+U058,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,300,In Progress,5,2025-06-24
+U058,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,75,In Progress,2,2025-12-30
+U058,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,43,Completed,3,2025-06-16
+U058,M010,React Development,Web Development,React,Frontend application development.,211,Completed,4,2025-11-25
+U058,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,96,In Progress,2,2026-02-02
+U058,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,127,Completed,4,2025-11-20
+U058,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,162,Completed,5,2025-09-07
+U058,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,144,In Progress,4,2025-10-22
+U059,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,215,In Progress,5,2025-06-29
+U059,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,169,Completed,2,2025-08-19
+U059,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,39,Completed,4,2026-06-04
+U059,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,70,Completed,2,2025-07-20
+U059,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,152,Completed,5,2026-04-29
+U059,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,151,Completed,5,2026-05-25
+U059,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,32,In Progress,5,2026-03-21
+U059,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,121,Completed,5,2025-10-04
+U059,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,217,Completed,4,2025-07-01
+U060,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,260,Completed,5,2025-10-13
+U060,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,42,Completed,2,2026-01-23
+U060,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,155,In Progress,5,2025-11-13
+U060,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,154,Completed,3,2026-02-08
+U060,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,117,Completed,2,2025-12-14
+U060,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,159,In Progress,5,2025-10-10
+U060,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,164,Completed,4,2025-10-01
+U060,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,119,Completed,4,2026-01-28
+U060,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,26,Completed,3,2026-01-03
+U060,M020,Frontend Development,Web Development,JavaScript,Modern web development.,27,Completed,3,2026-01-23
+U060,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,140,Completed,2,2025-09-17
+U060,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,169,Completed,4,2026-02-16
+U060,M010,React Development,Web Development,React,Frontend application development.,45,Completed,3,2026-02-09
+U060,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,188,In Progress,4,2025-09-15
+U061,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,264,Completed,4,2026-03-11
+U061,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,158,Completed,5,2026-01-08
+U061,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,245,Completed,4,2026-05-27
+U061,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,34,Completed,2,2026-02-16
+U061,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,25,In Progress,3,2025-09-19
+U061,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,20,Completed,5,2025-12-28
+U061,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,153,In Progress,4,2025-12-23
+U061,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,202,Completed,4,2026-05-16
+U061,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,57,Completed,2,2025-08-19
+U061,M022,Android Development,Mobile Development,Android,Mobile application development.,48,Completed,3,2025-09-19
+U061,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,138,In Progress,5,2025-12-06
+U061,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,170,Completed,5,2026-04-25
+U061,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,97,Completed,4,2026-01-01
+U061,M023,Data Engineering,Data Science,SQL,Database querying and data management.,60,Completed,3,2025-11-04
+U061,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,286,Completed,5,2026-01-04
+U061,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,163,Completed,3,2025-06-25
+U061,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,177,In Progress,5,2025-07-10
+U061,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,216,Completed,4,2026-01-09
+U061,M010,React Development,Web Development,React,Frontend application development.,52,Completed,4,2026-03-17
+U061,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,299,Completed,4,2025-08-26
+U062,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,39,Completed,4,2026-02-14
+U062,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,101,Completed,4,2026-03-22
+U062,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,105,Completed,2,2025-10-30
+U062,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,87,In Progress,2,2026-02-28
+U062,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,37,Completed,3,2025-12-18
+U062,M020,Frontend Development,Web Development,JavaScript,Modern web development.,147,Completed,5,2026-06-15
+U062,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,218,Completed,4,2025-11-03
+U062,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,162,Completed,5,2025-11-16
+U062,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,116,Completed,5,2025-12-18
+U062,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,45,Completed,5,2025-10-13
+U062,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,61,Completed,3,2025-10-27
+U062,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,28,In Progress,2,2026-01-16
+U062,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,101,In Progress,2,2026-02-02
+U062,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,38,Completed,2,2025-12-22
+U063,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,300,Completed,5,2026-05-31
+U063,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,287,Completed,5,2026-03-23
+U063,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,60,Completed,5,2026-05-19
+U063,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,104,Completed,2,2026-03-02
+U063,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,224,Completed,4,2025-06-24
+U063,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,289,Completed,5,2026-01-22
+U063,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,80,In Progress,4,2026-04-27
+U063,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,120,Completed,2,2025-08-27
+U063,M020,Frontend Development,Web Development,JavaScript,Modern web development.,59,Completed,5,2026-05-19
+U063,M022,Android Development,Mobile Development,Android,Mobile application development.,20,Completed,4,2025-11-09
+U064,M010,React Development,Web Development,React,Frontend application development.,163,Completed,4,2025-07-24
+U064,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,40,Completed,4,2025-10-16
+U064,M022,Android Development,Mobile Development,Android,Mobile application development.,198,Completed,4,2025-11-24
+U064,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,145,In Progress,5,2025-07-12
+U064,M020,Frontend Development,Web Development,JavaScript,Modern web development.,43,Completed,4,2025-07-22
+U064,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,67,In Progress,5,2025-12-08
+U064,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,114,Completed,5,2026-03-12
+U064,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,131,Completed,5,2026-02-01
+U064,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,139,Completed,5,2026-02-01
+U065,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,170,In Progress,5,2026-02-19
+U065,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,219,In Progress,4,2025-09-21
+U065,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,257,Completed,5,2025-06-29
+U065,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,166,Completed,5,2026-02-15
+U065,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,96,In Progress,5,2026-05-06
+U065,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,28,Completed,5,2025-10-01
+U065,M023,Data Engineering,Data Science,SQL,Database querying and data management.,50,Completed,3,2025-10-29
+U065,M022,Android Development,Mobile Development,Android,Mobile application development.,162,In Progress,4,2026-02-27
+U065,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,52,Completed,3,2026-05-25
+U065,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,40,Completed,5,2025-07-01
+U065,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,71,Completed,5,2025-07-29
+U066,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,190,Completed,5,2025-09-22
+U066,M020,Frontend Development,Web Development,JavaScript,Modern web development.,23,Completed,5,2025-06-22
+U066,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,48,Completed,5,2025-11-15
+U066,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,57,Completed,3,2025-08-29
+U066,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,47,In Progress,2,2025-08-31
+U066,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,93,In Progress,2,2025-09-14
+U066,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,225,Completed,5,2026-01-31
+U066,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,144,Completed,5,2025-08-27
+U066,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,29,Completed,5,2026-03-19
+U066,M023,Data Engineering,Data Science,SQL,Database querying and data management.,123,Completed,4,2026-04-03
+U067,M020,Frontend Development,Web Development,JavaScript,Modern web development.,199,Completed,5,2026-01-23
+U067,M022,Android Development,Mobile Development,Android,Mobile application development.,45,In Progress,5,2026-02-19
+U067,M023,Data Engineering,Data Science,SQL,Database querying and data management.,96,Completed,3,2025-11-01
+U067,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,88,Completed,4,2025-11-14
+U067,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,68,Completed,2,2025-11-01
+U067,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,124,Completed,3,2025-10-10
+U067,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,134,In Progress,5,2025-09-25
+U067,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,136,Completed,4,2026-01-07
+U067,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,154,Completed,5,2025-09-20
+U067,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,64,In Progress,2,2026-03-09
+U067,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,34,Completed,3,2026-02-08
+U067,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,136,In Progress,2,2026-05-21
+U067,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,70,In Progress,4,2026-01-26
+U067,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,138,Completed,4,2025-09-30
+U067,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,51,Completed,5,2025-07-02
+U067,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,81,Completed,2,2025-12-07
+U067,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,172,Completed,5,2025-10-30
+U068,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,118,In Progress,2,2026-05-21
+U068,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,266,Completed,4,2026-02-26
+U068,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,77,Completed,3,2025-07-04
+U068,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,88,In Progress,3,2025-07-17
+U068,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,151,In Progress,5,2026-06-05
+U068,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,141,Completed,2,2026-04-09
+U068,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,273,Completed,4,2026-06-11
+U068,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,84,Completed,3,2025-08-08
+U068,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,90,Completed,4,2025-11-11
+U068,M010,React Development,Web Development,React,Frontend application development.,209,In Progress,5,2025-10-23
+U069,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,196,Completed,5,2025-06-30
+U069,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,143,Completed,2,2026-05-14
+U069,M010,React Development,Web Development,React,Frontend application development.,90,Completed,4,2025-07-23
+U069,M022,Android Development,Mobile Development,Android,Mobile application development.,190,Completed,5,2026-02-02
+U069,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,168,Completed,5,2026-03-31
+U069,M020,Frontend Development,Web Development,JavaScript,Modern web development.,34,In Progress,3,2025-08-12
+U069,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,101,Completed,5,2025-07-02
+U069,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,26,Completed,3,2025-07-15
+U069,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,95,Completed,5,2026-02-03
+U069,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,123,In Progress,5,2025-11-29
+U069,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,169,In Progress,2,2025-06-18
+U069,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,107,Completed,3,2026-02-22
+U070,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,294,Completed,4,2025-12-26
+U070,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,76,In Progress,2,2025-12-16
+U070,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,98,Completed,3,2025-11-12
+U070,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,115,In Progress,4,2026-02-02
+U070,M022,Android Development,Mobile Development,Android,Mobile application development.,138,Completed,4,2026-04-16
+U070,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,133,Completed,5,2025-07-26
+U070,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,140,Completed,2,2026-03-08
+U070,M010,React Development,Web Development,React,Frontend application development.,294,Completed,4,2025-12-02
+U070,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,125,Completed,4,2026-05-19
+U070,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,55,In Progress,3,2026-03-05
+U070,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,124,Completed,4,2025-08-28
+U070,M023,Data Engineering,Data Science,SQL,Database querying and data management.,56,In Progress,5,2026-01-05
+U070,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,40,Completed,3,2025-10-09
+U070,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,65,Completed,4,2026-01-06
+U070,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,21,Completed,2,2025-10-27
+U070,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,73,Completed,4,2026-03-21
+U070,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,145,In Progress,3,2026-05-01
+U070,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,177,Completed,3,2025-11-05
+U071,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,77,Completed,3,2025-06-25
+U071,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,99,Completed,4,2026-04-10
+U071,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,218,Completed,4,2025-10-01
+U071,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,62,In Progress,4,2026-05-13
+U071,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,196,Completed,4,2026-01-18
+U071,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,153,Completed,5,2025-08-14
+U071,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,131,Completed,4,2025-06-29
+U071,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,107,Completed,3,2025-10-08
+U071,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,68,Completed,4,2026-03-23
+U071,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,24,Completed,5,2026-02-19
+U071,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,53,Completed,3,2026-02-27
+U071,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,170,Completed,2,2025-09-30
+U071,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,51,Completed,3,2025-12-10
+U071,M022,Android Development,Mobile Development,Android,Mobile application development.,216,Completed,4,2025-07-23
+U071,M020,Frontend Development,Web Development,JavaScript,Modern web development.,156,Completed,4,2025-07-31
+U071,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,172,Completed,2,2026-05-22
+U071,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,25,In Progress,2,2026-05-22
+U071,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,226,Completed,4,2025-10-31
+U072,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,179,In Progress,4,2025-08-09
+U072,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,127,Completed,3,2026-04-23
+U072,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,92,Completed,2,2026-04-18
+U072,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,147,In Progress,2,2026-03-06
+U072,M023,Data Engineering,Data Science,SQL,Database querying and data management.,187,Completed,4,2025-09-21
+U072,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,111,In Progress,3,2025-06-20
+U072,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,195,Completed,5,2026-03-25
+U072,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,260,Completed,4,2025-10-04
+U072,M022,Android Development,Mobile Development,Android,Mobile application development.,143,Completed,3,2025-12-28
+U072,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,120,Completed,4,2026-06-09
+U072,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,148,In Progress,4,2025-08-26
+U072,M010,React Development,Web Development,React,Frontend application development.,58,Completed,5,2026-04-30
+U072,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,145,In Progress,4,2026-02-04
+U072,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,136,Completed,3,2026-01-15
+U073,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,131,Completed,4,2026-06-11
+U073,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,63,Completed,3,2025-12-29
+U073,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,132,In Progress,4,2025-08-01
+U073,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,43,In Progress,4,2025-12-07
+U073,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,66,In Progress,4,2026-04-18
+U073,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,122,In Progress,5,2025-10-25
+U073,M010,React Development,Web Development,React,Frontend application development.,218,Completed,5,2025-06-27
+U073,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,127,In Progress,5,2025-07-18
+U073,M022,Android Development,Mobile Development,Android,Mobile application development.,48,Completed,3,2026-04-09
+U073,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,160,Completed,4,2026-04-23
+U073,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,171,Completed,5,2025-10-11
+U073,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,66,In Progress,5,2025-08-07
+U074,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,100,In Progress,4,2026-06-09
+U074,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,106,Completed,3,2025-09-23
+U074,M020,Frontend Development,Web Development,JavaScript,Modern web development.,230,Completed,4,2025-07-12
+U074,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,243,In Progress,4,2025-12-20
+U074,M022,Android Development,Mobile Development,Android,Mobile application development.,58,Completed,5,2025-09-03
+U074,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,22,Completed,2,2025-07-21
+U074,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,249,In Progress,4,2025-10-18
+U074,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,62,Completed,5,2026-05-08
+U074,M023,Data Engineering,Data Science,SQL,Database querying and data management.,102,In Progress,5,2026-02-12
+U074,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,91,Completed,4,2026-05-21
+U074,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,260,In Progress,4,2025-07-21
+U074,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,223,In Progress,5,2026-02-15
+U074,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,237,In Progress,4,2025-10-31
+U074,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,42,Completed,5,2025-10-03
+U075,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,136,In Progress,3,2025-12-23
+U075,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,33,In Progress,4,2026-02-21
+U075,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,104,Completed,5,2025-09-02
+U075,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,113,In Progress,5,2025-10-27
+U075,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,144,Completed,4,2025-07-13
+U075,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,120,Completed,4,2025-12-23
+U075,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,282,Completed,5,2026-01-17
+U075,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,47,Completed,4,2026-05-23
+U075,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,246,Completed,4,2026-04-05
+U075,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,147,Completed,5,2026-02-05
+U075,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,68,Completed,3,2026-04-15
+U075,M020,Frontend Development,Web Development,JavaScript,Modern web development.,75,In Progress,5,2025-10-24
+U075,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,106,Completed,3,2026-04-21
+U075,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,131,Completed,5,2025-07-26
+U075,M010,React Development,Web Development,React,Frontend application development.,135,Completed,2,2025-10-24
+U076,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,119,In Progress,2,2025-07-14
+U076,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,149,Completed,4,2025-12-01
+U076,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,275,Completed,5,2025-06-26
+U076,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,90,In Progress,3,2025-11-24
+U076,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,195,Completed,5,2025-10-27
+U076,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,155,Completed,4,2025-11-16
+U076,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,160,Completed,4,2026-01-06
+U076,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,171,In Progress,4,2026-02-28
+U076,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,108,Completed,4,2025-07-06
+U076,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,286,In Progress,4,2026-03-16
+U076,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,149,Completed,5,2025-12-17
+U076,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,169,In Progress,5,2025-08-27
+U076,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,156,In Progress,5,2026-01-20
+U076,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,23,In Progress,5,2025-09-21
+U076,M022,Android Development,Mobile Development,Android,Mobile application development.,26,Completed,2,2025-12-02
+U076,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,33,In Progress,3,2025-07-07
+U076,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,171,Completed,4,2026-01-30
+U076,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,193,Completed,4,2025-07-01
+U077,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,163,In Progress,3,2025-11-28
+U077,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,150,In Progress,3,2025-06-24
+U077,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,32,In Progress,4,2025-12-02
+U077,M023,Data Engineering,Data Science,SQL,Database querying and data management.,226,Completed,5,2025-06-30
+U077,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,161,Completed,4,2026-05-19
+U077,M010,React Development,Web Development,React,Frontend application development.,184,Completed,4,2026-03-04
+U077,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,177,Completed,5,2025-07-26
+U077,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,170,Completed,4,2025-09-09
+U077,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,69,Completed,3,2026-01-16
+U077,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,65,Completed,5,2025-07-01
+U077,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,67,Completed,2,2026-03-19
+U077,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,116,Completed,2,2026-05-26
+U078,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,280,Completed,4,2025-08-04
+U078,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,245,Completed,5,2025-08-26
+U078,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,138,Completed,5,2025-06-18
+U078,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,254,In Progress,5,2026-02-23
+U078,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,253,Completed,4,2026-05-12
+U078,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,226,Completed,4,2025-09-10
+U078,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,43,In Progress,5,2025-12-19
+U078,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,74,Completed,3,2025-07-11
+U078,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,104,In Progress,4,2025-12-13
+U078,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,175,Completed,5,2025-08-03
+U078,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,263,Completed,5,2025-07-18
+U078,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,49,Completed,2,2025-07-08
+U078,M020,Frontend Development,Web Development,JavaScript,Modern web development.,134,In Progress,4,2026-02-12
+U078,M022,Android Development,Mobile Development,Android,Mobile application development.,30,In Progress,3,2025-07-01
+U079,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,144,Completed,5,2026-05-24
+U079,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,69,In Progress,4,2026-01-02
+U079,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,144,Completed,4,2026-03-22
+U079,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,280,In Progress,4,2026-05-13
+U079,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,74,Completed,3,2025-06-30
+U079,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,46,In Progress,5,2026-03-02
+U079,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,38,In Progress,5,2025-06-29
+U079,M010,React Development,Web Development,React,Frontend application development.,126,Completed,4,2025-10-23
+U079,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,29,Completed,4,2026-05-02
+U079,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,33,Completed,2,2026-03-16
+U079,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,162,Completed,4,2026-05-10
+U079,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,86,Completed,3,2025-11-19
+U079,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,135,Completed,5,2025-07-28
+U080,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,148,In Progress,4,2026-04-22
+U080,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,295,Completed,5,2026-01-12
+U080,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,92,Completed,2,2025-11-03
+U080,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,221,In Progress,5,2025-07-12
+U080,M022,Android Development,Mobile Development,Android,Mobile application development.,241,In Progress,4,2026-03-27
+U080,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,54,In Progress,3,2025-11-27
+U080,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,56,In Progress,4,2026-01-14
+U080,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,22,Completed,4,2025-09-05
+U080,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,51,Completed,3,2026-05-25
+U080,M020,Frontend Development,Web Development,JavaScript,Modern web development.,266,Completed,4,2025-08-14
+U080,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,157,In Progress,5,2025-09-08
+U080,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,98,Completed,2,2026-02-28
+U080,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,74,In Progress,4,2025-11-16
+U080,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,61,Completed,3,2026-03-13
+U081,M020,Frontend Development,Web Development,JavaScript,Modern web development.,94,Completed,2,2025-07-07
+U081,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,84,Completed,2,2026-04-26
+U081,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,268,Completed,4,2025-10-09
+U081,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,111,Completed,4,2026-04-11
+U081,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,45,Completed,3,2026-01-21
+U081,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,69,In Progress,2,2026-01-04
+U081,M022,Android Development,Mobile Development,Android,Mobile application development.,135,Completed,5,2025-12-29
+U081,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,297,Completed,5,2025-08-20
+U081,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,164,In Progress,3,2025-08-29
+U081,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,200,In Progress,5,2025-11-08
+U081,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,121,In Progress,4,2026-01-06
+U082,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,134,In Progress,5,2025-12-14
+U082,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,244,Completed,5,2025-09-06
+U082,M023,Data Engineering,Data Science,SQL,Database querying and data management.,164,Completed,4,2025-07-20
+U082,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,91,Completed,2,2026-04-05
+U082,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,87,Completed,3,2025-07-30
+U082,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,39,Completed,2,2026-06-06
+U082,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,168,Completed,2,2025-08-23
+U082,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,171,In Progress,5,2026-02-27
+U082,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,261,Completed,4,2026-02-02
+U082,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,58,Completed,5,2025-12-10
+U082,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,77,Completed,5,2025-08-18
+U083,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,243,Completed,4,2025-12-14
+U083,M010,React Development,Web Development,React,Frontend application development.,76,Completed,2,2025-10-09
+U083,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,36,In Progress,3,2026-01-31
+U083,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,79,Completed,4,2026-05-25
+U083,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,152,Completed,3,2025-12-13
+U083,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,140,Completed,5,2025-10-26
+U083,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,130,Completed,4,2025-07-18
+U083,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,46,Completed,4,2025-06-20
+U083,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,87,In Progress,4,2025-08-23
+U083,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,116,Completed,3,2025-07-16
+U083,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,113,Completed,5,2025-08-19
+U083,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,252,In Progress,4,2026-02-07
+U083,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,77,In Progress,5,2025-09-24
+U083,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,110,In Progress,5,2025-12-21
+U083,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,143,In Progress,5,2025-08-10
+U083,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,148,In Progress,2,2026-04-05
+U083,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,62,In Progress,5,2026-02-18
+U083,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,151,In Progress,2,2025-07-21
+U083,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,174,Completed,5,2026-03-31
+U084,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,142,In Progress,5,2025-10-13
+U084,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,171,In Progress,3,2026-03-25
+U084,M020,Frontend Development,Web Development,JavaScript,Modern web development.,25,In Progress,5,2026-02-11
+U084,M023,Data Engineering,Data Science,SQL,Database querying and data management.,52,Completed,2,2025-08-26
+U084,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,54,In Progress,3,2025-07-28
+U084,M022,Android Development,Mobile Development,Android,Mobile application development.,266,In Progress,4,2026-04-01
+U084,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,162,Completed,4,2026-02-03
+U084,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,152,In Progress,3,2025-11-20
+U084,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,92,Completed,2,2026-05-03
+U084,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,134,Completed,3,2025-08-09
+U085,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,78,In Progress,2,2025-12-04
+U085,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,53,Completed,5,2026-04-21
+U085,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,71,In Progress,2,2025-09-21
+U085,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,58,In Progress,5,2025-08-09
+U085,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,165,Completed,4,2025-10-15
+U085,M020,Frontend Development,Web Development,JavaScript,Modern web development.,156,Completed,2,2025-10-01
+U085,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,43,Completed,2,2025-10-12
+U085,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,274,Completed,4,2025-09-12
+U085,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,130,In Progress,2,2025-09-21
+U085,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,114,In Progress,5,2026-05-24
+U085,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,78,Completed,5,2025-10-12
+U085,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,209,Completed,5,2025-08-18
+U085,M022,Android Development,Mobile Development,Android,Mobile application development.,128,Completed,2,2026-04-08
+U085,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,142,In Progress,4,2026-02-16
+U085,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,92,Completed,2,2025-08-13
+U086,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,147,Completed,5,2026-03-28
+U086,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,169,Completed,5,2026-02-06
+U086,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,257,In Progress,5,2025-11-11
+U086,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,276,Completed,5,2026-01-25
+U086,M023,Data Engineering,Data Science,SQL,Database querying and data management.,72,In Progress,5,2025-11-16
+U086,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,165,In Progress,5,2025-12-08
+U086,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,84,Completed,5,2026-01-09
+U086,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,121,In Progress,4,2026-04-06
+U086,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,178,Completed,4,2025-10-30
+U086,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,45,Completed,3,2026-02-26
+U086,M022,Android Development,Mobile Development,Android,Mobile application development.,106,Completed,5,2025-09-07
+U086,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,61,In Progress,2,2025-11-28
+U086,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,43,Completed,2,2026-04-02
+U086,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,273,Completed,5,2025-11-05
+U086,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,36,Completed,2,2026-02-01
+U086,M020,Frontend Development,Web Development,JavaScript,Modern web development.,114,In Progress,3,2026-05-06
+U087,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,69,Completed,4,2026-05-29
+U087,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,177,In Progress,3,2026-03-21
+U087,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,112,In Progress,2,2026-02-13
+U087,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,60,In Progress,2,2026-05-02
+U087,M020,Frontend Development,Web Development,JavaScript,Modern web development.,122,In Progress,4,2025-12-17
+U087,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,123,Completed,5,2025-08-19
+U087,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,152,In Progress,3,2026-06-08
+U087,M010,React Development,Web Development,React,Frontend application development.,43,Completed,2,2025-09-07
+U087,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,163,Completed,4,2025-08-21
+U087,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,208,Completed,5,2026-01-25
+U087,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,175,Completed,3,2026-03-08
+U087,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,123,In Progress,5,2025-08-25
+U087,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,186,Completed,4,2026-03-18
+U087,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,149,Completed,5,2026-04-22
+U087,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,148,Completed,2,2026-01-16
+U087,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,49,In Progress,4,2025-09-26
+U087,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,157,Completed,4,2025-08-25
+U088,M023,Data Engineering,Data Science,SQL,Database querying and data management.,49,Completed,5,2026-02-03
+U088,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,217,Completed,4,2025-07-26
+U088,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,78,In Progress,3,2026-01-05
+U088,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,210,Completed,5,2025-09-24
+U088,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,87,Completed,2,2026-02-08
+U088,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,43,Completed,4,2025-11-23
+U088,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,39,In Progress,4,2025-09-05
+U088,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,141,In Progress,3,2026-01-06
+U088,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,75,Completed,4,2025-08-26
+U088,M022,Android Development,Mobile Development,Android,Mobile application development.,66,In Progress,4,2025-07-01
+U088,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,147,Completed,3,2026-03-05
+U088,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,81,Completed,3,2026-01-31
+U089,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,258,In Progress,4,2026-05-25
+U089,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,115,Completed,5,2025-08-02
+U089,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,146,In Progress,4,2025-08-25
+U089,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,145,Completed,4,2026-03-14
+U089,M020,Frontend Development,Web Development,JavaScript,Modern web development.,121,Completed,4,2026-02-22
+U089,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,133,In Progress,4,2025-09-19
+U089,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,142,Completed,5,2025-09-12
+U089,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,248,In Progress,4,2025-12-20
+U089,M023,Data Engineering,Data Science,SQL,Database querying and data management.,64,Completed,5,2025-10-24
+U089,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,152,Completed,2,2025-10-23
+U089,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,22,Completed,4,2026-06-09
+U090,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,73,In Progress,5,2025-11-13
+U090,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,113,Completed,4,2025-11-22
+U090,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,235,In Progress,5,2026-03-15
+U090,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,167,Completed,3,2025-06-29
+U090,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,45,In Progress,3,2026-01-28
+U090,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,162,Completed,3,2025-11-06
+U090,M020,Frontend Development,Web Development,JavaScript,Modern web development.,70,In Progress,5,2026-04-02
+U090,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,241,Completed,4,2026-06-11
+U090,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,227,Completed,4,2025-10-03
+U090,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,281,Completed,4,2025-09-24
+U090,M023,Data Engineering,Data Science,SQL,Database querying and data management.,144,In Progress,4,2026-01-13
+U090,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,163,In Progress,4,2025-08-29
+U090,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,121,Completed,2,2026-04-26
+U090,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,135,Completed,4,2026-02-25
+U090,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,141,In Progress,4,2025-07-28
+U090,M022,Android Development,Mobile Development,Android,Mobile application development.,135,In Progress,2,2025-12-26
+U090,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,112,In Progress,4,2025-12-13
+U090,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,108,Completed,4,2026-06-05
+U091,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,150,Completed,4,2025-10-09
+U091,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,40,Completed,5,2025-12-02
+U091,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,138,In Progress,4,2025-07-27
+U091,M022,Android Development,Mobile Development,Android,Mobile application development.,62,Completed,3,2025-07-23
+U091,M020,Frontend Development,Web Development,JavaScript,Modern web development.,127,Completed,4,2025-07-27
+U091,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,38,Completed,5,2026-05-06
+U091,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,207,Completed,4,2026-02-19
+U091,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,101,Completed,4,2025-07-16
+U091,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,88,Completed,4,2025-08-10
+U091,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,89,In Progress,5,2025-10-31
+U091,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,270,Completed,5,2025-09-22
+U091,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,125,Completed,5,2026-03-22
+U091,M010,React Development,Web Development,React,Frontend application development.,125,Completed,4,2026-04-12
+U091,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,289,Completed,4,2026-02-07
+U092,M023,Data Engineering,Data Science,SQL,Database querying and data management.,287,Completed,4,2025-11-28
+U092,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,78,Completed,4,2026-02-09
+U092,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,233,Completed,5,2025-07-30
+U092,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,53,Completed,3,2025-09-19
+U092,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,27,In Progress,3,2026-05-29
+U092,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,103,In Progress,4,2025-10-15
+U092,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,158,In Progress,5,2026-01-27
+U092,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,154,Completed,5,2025-06-23
+U092,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,171,Completed,3,2025-08-14
+U092,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,164,Completed,5,2025-11-05
+U092,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,108,Completed,4,2025-10-12
+U092,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,142,In Progress,4,2025-11-01
+U092,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,213,Completed,5,2025-11-16
+U092,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,59,Completed,4,2026-01-11
+U092,M022,Android Development,Mobile Development,Android,Mobile application development.,20,In Progress,2,2025-09-21
+U092,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,108,In Progress,3,2026-01-20
+U092,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,156,Completed,5,2026-06-11
+U092,M010,React Development,Web Development,React,Frontend application development.,242,Completed,5,2026-01-13
+U092,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,230,Completed,4,2026-01-17
+U093,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,180,Completed,5,2026-02-13
+U093,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,192,Completed,5,2025-07-18
+U093,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,225,Completed,5,2026-03-11
+U093,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,66,Completed,2,2026-04-07
+U093,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,48,Completed,4,2025-07-24
+U093,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,178,Completed,5,2025-10-27
+U093,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,299,Completed,5,2025-08-01
+U093,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,68,Completed,5,2026-01-02
+U093,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,58,In Progress,2,2026-05-21
+U093,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,67,In Progress,2,2026-04-24
+U093,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,188,Completed,5,2026-04-12
+U093,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,22,Completed,5,2026-02-16
+U093,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,158,Completed,4,2026-06-08
+U093,M023,Data Engineering,Data Science,SQL,Database querying and data management.,175,Completed,5,2025-12-22
+U093,M020,Frontend Development,Web Development,JavaScript,Modern web development.,99,In Progress,5,2025-10-03
+U093,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,238,Completed,5,2025-06-24
+U093,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,204,In Progress,4,2026-05-05
+U094,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,137,Completed,3,2026-04-28
+U094,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,141,Completed,3,2025-11-28
+U094,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,202,Completed,5,2026-03-26
+U094,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,260,In Progress,4,2025-09-22
+U094,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,84,In Progress,2,2025-10-12
+U094,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,70,In Progress,4,2025-12-13
+U094,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,290,Completed,4,2026-02-24
+U094,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,80,In Progress,2,2025-07-26
+U094,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,103,Completed,5,2026-06-08
+U094,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,90,In Progress,3,2025-08-20
+U094,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,221,Completed,4,2026-02-11
+U094,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,30,In Progress,2,2025-08-22
+U094,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,172,Completed,5,2026-03-28
+U094,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,142,Completed,5,2026-02-08
+U094,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,247,Completed,4,2026-04-30
+U094,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,180,In Progress,4,2026-05-16
+U094,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,211,Completed,4,2025-07-20
+U094,M023,Data Engineering,Data Science,SQL,Database querying and data management.,157,Completed,3,2026-04-22
+U094,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,144,Completed,3,2026-02-16
+U094,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,162,Completed,4,2025-07-20
+U095,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,159,In Progress,3,2025-12-19
+U095,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,139,Completed,4,2026-01-26
+U095,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,137,In Progress,4,2025-09-17
+U095,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,135,Completed,3,2026-01-15
+U095,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,158,Completed,4,2025-12-10
+U095,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,20,In Progress,5,2025-07-24
+U095,M023,Data Engineering,Data Science,SQL,Database querying and data management.,67,In Progress,5,2026-06-06
+U095,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,178,Completed,4,2026-02-13
+U095,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,136,Completed,5,2025-07-13
+U095,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,168,Completed,5,2025-09-20
+U095,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,261,Completed,5,2026-03-29
+U095,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,102,In Progress,4,2025-11-18
+U095,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,48,In Progress,4,2026-04-27
+U095,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,131,Completed,4,2026-04-10
+U095,M010,React Development,Web Development,React,Frontend application development.,28,Completed,3,2026-03-04
+U095,M020,Frontend Development,Web Development,JavaScript,Modern web development.,144,In Progress,2,2026-03-09
+U095,M022,Android Development,Mobile Development,Android,Mobile application development.,28,Completed,2,2025-08-27
+U095,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,288,Completed,5,2025-10-08
+U095,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,32,Completed,4,2025-12-10
+U095,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,275,Completed,4,2026-05-10
+U096,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,162,In Progress,4,2025-11-15
+U096,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,34,In Progress,4,2025-08-04
+U096,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,255,Completed,5,2026-05-26
+U096,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,97,Completed,2,2026-05-07
+U096,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,152,Completed,3,2026-04-27
+U096,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,79,Completed,2,2025-09-16
+U096,M028,CI/CD Pipelines,DevOps,Kubernetes,Container orchestration and scaling.,168,In Progress,5,2026-03-09
+U096,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,265,Completed,4,2025-07-30
+U097,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,46,In Progress,5,2026-03-22
+U097,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,160,Completed,3,2025-11-22
+U097,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,60,Completed,4,2025-09-15
+U097,M014,Natural Language Processing,Artificial Intelligence,Python,Learn Python programming and automation.,210,Completed,5,2026-01-05
+U097,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,115,Completed,4,2025-11-16
+U097,M004,Machine Learning Basics,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,102,In Progress,5,2025-08-08
+U097,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,264,In Progress,4,2025-09-09
+U097,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,116,Completed,3,2025-09-07
+U097,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,112,Completed,4,2025-10-27
+U097,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,121,Completed,5,2026-06-15
+U098,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,55,In Progress,3,2026-01-31
+U098,M010,React Development,Web Development,React,Frontend application development.,169,Completed,4,2026-02-08
+U098,M020,Frontend Development,Web Development,JavaScript,Modern web development.,85,In Progress,3,2026-01-13
+U098,M001,Python Fundamentals,Data Science,Python,Learn Python programming and automation.,166,In Progress,2,2025-11-23
+U098,M017,Linux Administration,DevOps,Docker,Containerization and deployment.,39,In Progress,3,2025-12-31
+U098,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,64,Completed,5,2025-10-09
+U098,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,172,In Progress,2,2025-07-22
+U098,M027,Cloud Security,Cloud Computing,AWS,Cloud computing concepts and services.,129,In Progress,5,2025-08-24
+U098,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,40,Completed,5,2026-05-18
+U098,M008,Kubernetes Essentials,DevOps,Kubernetes,Container orchestration and scaling.,209,Completed,5,2025-11-05
+U098,M007,Docker Fundamentals,DevOps,Docker,Containerization and deployment.,50,In Progress,5,2026-02-19
+U098,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,117,Completed,2,2026-05-19
+U098,M023,Data Engineering,Data Science,SQL,Database querying and data management.,154,In Progress,4,2026-05-25
+U098,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,258,Completed,5,2025-08-30
+U098,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,103,Completed,3,2025-10-01
+U098,M030,Generative AI,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,59,In Progress,3,2026-05-21
+U098,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,234,Completed,5,2025-08-15
+U098,M021,Backend APIs,Web Development,Python,Learn Python programming and automation.,76,Completed,2,2025-11-06
+U098,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,220,Completed,5,2026-04-01
+U099,M011,JavaScript Essentials,Web Development,JavaScript,Modern web development.,148,Completed,5,2025-11-05
+U099,M003,SQL for Analytics,Data Science,SQL,Database querying and data management.,54,Completed,3,2025-10-12
+U099,M016,Azure Fundamentals,Cloud Computing,AWS,Cloud computing concepts and services.,144,Completed,3,2025-11-25
+U099,M019,Ethical Hacking,Cyber Security,Cyber Security,Security principles and risk management.,263,In Progress,4,2025-08-04
+U099,M024,MLOps Fundamentals,Machine Learning,Docker,Containerization and deployment.,82,Completed,3,2026-05-10
+U099,M002,Advanced Python,Data Science,Python,Learn Python programming and automation.,130,In Progress,4,2026-01-01
+U099,M018,Network Security,Cyber Security,Cyber Security,Security principles and risk management.,148,Completed,4,2025-07-07
+U099,M013,Statistics for Data Science,Data Science,Data Analysis,Data exploration and visualization.,228,Completed,5,2025-12-10
+U099,M009,Cyber Security Basics,Cyber Security,Cyber Security,Security principles and risk management.,168,Completed,5,2026-01-02
+U099,M029,Advanced SQL,Data Science,SQL,Database querying and data management.,172,In Progress,4,2025-07-15
+U100,M025,Recommender Systems,Machine Learning,Machine Learning,Supervised and unsupervised learning techniques.,131,Completed,5,2026-02-16
+U100,M010,React Development,Web Development,React,Frontend application development.,115,Completed,3,2026-03-28
+U100,M006,AWS Cloud Practitioner,Cloud Computing,AWS,Cloud computing concepts and services.,148,Completed,4,2026-05-19
+U100,M012,Data Visualization,Data Science,Data Analysis,Data exploration and visualization.,178,Completed,3,2026-04-01
+U100,M020,Frontend Development,Web Development,JavaScript,Modern web development.,23,Completed,4,2025-12-22
+U100,M015,Computer Vision,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,198,Completed,4,2025-10-28
+U100,M026,Prompt Engineering,Artificial Intelligence,Python,Learn Python programming and automation.,25,In Progress,5,2025-12-28
+U100,M005,Deep Learning Essentials,Artificial Intelligence,Deep Learning,Neural networks and AI applications.,257,Completed,4,2026-02-27
